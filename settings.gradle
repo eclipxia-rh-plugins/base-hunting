@@ -11,4 +11,4 @@ pluginManagement {
 rootProject.name = 'base-hunting'
 
 //one project per supported minecraft version, shared code lives in common/
-include 'versions:1.21.4', 'versions:1.21.11'
+include 'versions:1.21.4', 'versions:1.21.11', 'versions:26.4.1'
