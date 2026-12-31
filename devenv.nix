@@ -16,7 +16,7 @@ in
 
   languages.java = {
     enable = true;
-    jdk.package = pkgs.jdk21; # runs Gradle
+    jdk.package = pkgs.jdk25; # runs Gradle
   };
 
   env = {
