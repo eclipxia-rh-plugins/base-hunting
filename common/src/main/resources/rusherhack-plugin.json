@@ -1,0 +1,13 @@
+{
+  "Plugin-Class": "org.example.ExamplePlugin",
+  "Name": "base-hunting",
+  "Version": "${plugin_version}",
+  "Description": "Base hunting addon (spiral)",
+  "URL": "https://github.com/RusherDevelopment/example-plugin",
+  "Authors": [
+    "eclipxia"
+  ],
+  "Minecraft-Versions": [
+    "${minecraft_version}"
+  ]
+}
